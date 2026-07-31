@@ -1,0 +1,122 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+.form-container{
+    width:360px;
+    padding:40px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 10px 30px rgba(0,255,255,0.3);
+}
+
+.form-container h2{
+    color:#fff;
+    text-align:center;
+    margin-bottom:30px;
+    font-size:32px;
+    letter-spacing:2px;
+}
+
+ .input-box input{
+    width:100%;
+    padding:15px 10px;
+    background:transparent;
+    border:none;
+    outline:none;
+    color:#fff;
+    font-size:16px;
+    border-bottom:2px solid rgba(255,255,255,.5);
+    transition:0.4s;
+}
+
+.input-box{
+    position: relative;
+    margin: 30px 0;
+}
+.input-box input:focus{
+    border-bottom:2px solid #00ffff;
+    box-shadow:0 8px 20px rgba(0,255,255,0.8);
+}
+
+.input-box span{
+    position: absolute;
+    top: -10px;       /* Above the line */
+    left: 0;
+    color: #00ffff;
+    font-size: 13px;
+    font-weight: bold;
+    background: transparent;
+}
+
+ 
+
+.input-box input:focus + span{
+    color:#00ffff;
+    text-shadow:0 0 10px #00ffff;
+}
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:20px 0;
+    color:#fff;
+    font-size:14px;
+}
+
+.options a{
+    color:#00ffff;
+    text-decoration:none;
+}
+
+.options a:hover{
+    text-decoration:underline;
+}
+
+.submit-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(90deg,#00ffff,#00ff99);
+    color:#000;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.submit-btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 5px 16px #00ffff;
+}
+
+.signup{
+    margin-top:20px;
+    text-align:center;
+    color:#fff;
+}
+
+.signup a{
+    color:#00ffff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.signup a:hover{
+    text-decoration:underline;
+}
